@@ -1,0 +1,29 @@
+{
+  "package_name": "qwen35-08b-food16-amount-current-best-v7c-20260518",
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "best_candidate": "v7c_ckpt240_foodrepair_lr035",
+  "lora_path_windows": "D:\\llm\\saves\\qwen35-08b-yuke-food16-amount-v7c-ckpt240-foodrepair-lr035\\lora",
+  "lora_path_wsl": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7c-ckpt240-foodrepair-lr035/lora",
+  "source_mnn_path_windows": "D:\\llm\\mnn_output\\qwen35-08b-yuke-food16-amount-v7c-best-lm4-visual8",
+  "export_quantization": {
+    "lm_quant_bit": 4,
+    "lm_quant_block": 128,
+    "visual_quant_bit": 8,
+    "visual_quant_block": 128,
+    "hqq": true
+  },
+  "formal_eval": {
+    "food240": {
+      "correct": 216,
+      "total": 240,
+      "accuracy": 0.9
+    },
+    "amount960": {
+      "correct": 833,
+      "total": 960,
+      "accuracy": 0.8677083333333333
+    },
+    "score": 0.8871
+  },
+  "selection_note": "v8 trained five additional candidates, but none exceeded v7c on the formal Food240+Amount960 ranking."
+}

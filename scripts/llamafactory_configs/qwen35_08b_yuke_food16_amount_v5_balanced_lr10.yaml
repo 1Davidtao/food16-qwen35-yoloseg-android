@@ -1,0 +1,49 @@
+### FOOD16 amount v5 candidate A: v4 continuation, 少/多 upweighted
+model_name_or_path: /mnt/d/llm/models/Qwen/Qwen3.5-0.8B
+adapter_name_or_path: /mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v4-visual/lora
+trust_remote_code: true
+image_max_pixels: 262144
+
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.05
+lora_target: all
+freeze_vision_tower: false
+freeze_multi_modal_projector: false
+freeze_language_model: false
+
+quantization_bit: 4
+quantization_method: bitsandbytes
+upcast_layernorm: true
+
+dataset: yuke_food16_train_v3,yuke_food16_amount_v5_balanced_train,yuke_food16_identity_train_v3,yuke_food16_text_v3_train,yuke_food16_amount_v5_balanced_text_train
+eval_dataset: yuke_food16_val_v3,yuke_food16_amount_v5_balanced_val,yuke_food16_identity_val_v3,yuke_food16_text_v3_val,yuke_food16_amount_v5_balanced_text_val
+template: qwen3_5_nothink
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 1
+
+output_dir: /mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v5-balanced-lr10/lora
+overwrite_output_dir: true
+logging_steps: 10
+save_steps: 100
+save_total_limit: 3
+save_only_model: false
+plot_loss: true
+report_to: none
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-6
+num_train_epochs: 0.35
+lr_scheduler_type: cosine
+warmup_steps: 16
+bf16: true
+gradient_checkpointing: true
+dataloader_num_workers: 1
+
+per_device_eval_batch_size: 1
+eval_strategy: "no"

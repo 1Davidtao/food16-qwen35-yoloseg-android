@@ -1,0 +1,2368 @@
+{
+  "summary": {
+    "total": 240,
+    "correct": 216,
+    "accuracy": 0.9,
+    "errors": 24
+  },
+  "class_metrics": {
+    "烤鸡": {
+      "total": 15,
+      "correct": 15,
+      "accuracy": 1.0
+    },
+    "鸡腿": {
+      "total": 15,
+      "correct": 13,
+      "accuracy": 0.8666666666666667
+    },
+    "鸡翅": {
+      "total": 15,
+      "correct": 12,
+      "accuracy": 0.8
+    },
+    "薯条": {
+      "total": 15,
+      "correct": 14,
+      "accuracy": 0.9333333333333333
+    },
+    "土豆块": {
+      "total": 15,
+      "correct": 13,
+      "accuracy": 0.8666666666666667
+    },
+    "牛排": {
+      "total": 15,
+      "correct": 15,
+      "accuracy": 1.0
+    },
+    "培根": {
+      "total": 15,
+      "correct": 13,
+      "accuracy": 0.8666666666666667
+    },
+    "肉": {
+      "total": 15,
+      "correct": 9,
+      "accuracy": 0.6
+    },
+    "虾": {
+      "total": 15,
+      "correct": 14,
+      "accuracy": 0.9333333333333333
+    },
+    "鱼": {
+      "total": 15,
+      "correct": 14,
+      "accuracy": 0.9333333333333333
+    },
+    "烤肠": {
+      "total": 15,
+      "correct": 12,
+      "accuracy": 0.8
+    },
+    "糕点": {
+      "total": 15,
+      "correct": 14,
+      "accuracy": 0.9333333333333333
+    },
+    "蔬菜": {
+      "total": 15,
+      "correct": 14,
+      "accuracy": 0.9333333333333333
+    },
+    "排骨": {
+      "total": 15,
+      "correct": 14,
+      "accuracy": 0.9333333333333333
+    },
+    "披萨": {
+      "total": 15,
+      "correct": 15,
+      "accuracy": 1.0
+    },
+    "洋葱圈": {
+      "total": 15,
+      "correct": 15,
+      "accuracy": 1.0
+    }
+  },
+  "confusion": [
+    {
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "count": 13
+    },
+    {
+      "expected": "土豆块",
+      "predicted": "烤鸡",
+      "count": 1
+    },
+    {
+      "expected": "土豆块",
+      "predicted": "薯条",
+      "count": 1
+    },
+    {
+      "expected": "培根",
+      "predicted": "培根",
+      "count": 13
+    },
+    {
+      "expected": "培根",
+      "predicted": "肉",
+      "count": 2
+    },
+    {
+      "expected": "披萨",
+      "predicted": "披萨",
+      "count": 15
+    },
+    {
+      "expected": "排骨",
+      "predicted": "排骨",
+      "count": 14
+    },
+    {
+      "expected": "排骨",
+      "predicted": "烤鸡",
+      "count": 1
+    },
+    {
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "count": 15
+    },
+    {
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "count": 12
+    },
+    {
+      "expected": "烤肠",
+      "predicted": "烤鸡",
+      "count": 2
+    },
+    {
+      "expected": "烤肠",
+      "predicted": "肉",
+      "count": 1
+    },
+    {
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "count": 15
+    },
+    {
+      "expected": "牛排",
+      "predicted": "牛排",
+      "count": 15
+    },
+    {
+      "expected": "糕点",
+      "predicted": "烤鸡",
+      "count": 1
+    },
+    {
+      "expected": "糕点",
+      "predicted": "糕点",
+      "count": 14
+    },
+    {
+      "expected": "肉",
+      "predicted": "培根",
+      "count": 1
+    },
+    {
+      "expected": "肉",
+      "predicted": "烤鸡",
+      "count": 1
+    },
+    {
+      "expected": "肉",
+      "predicted": "牛排",
+      "count": 4
+    },
+    {
+      "expected": "肉",
+      "predicted": "肉",
+      "count": 9
+    },
+    {
+      "expected": "蔬菜",
+      "predicted": "土豆块",
+      "count": 1
+    },
+    {
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "count": 14
+    },
+    {
+      "expected": "薯条",
+      "predicted": "土豆块",
+      "count": 1
+    },
+    {
+      "expected": "薯条",
+      "predicted": "薯条",
+      "count": 14
+    },
+    {
+      "expected": "虾",
+      "predicted": "虾",
+      "count": 14
+    },
+    {
+      "expected": "虾",
+      "predicted": "鸡翅",
+      "count": 1
+    },
+    {
+      "expected": "鱼",
+      "predicted": "烤鸡",
+      "count": 1
+    },
+    {
+      "expected": "鱼",
+      "predicted": "鱼",
+      "count": 14
+    },
+    {
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "count": 3
+    },
+    {
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "count": 12
+    },
+    {
+      "expected": "鸡腿",
+      "predicted": "烤鸡",
+      "count": 2
+    },
+    {
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "count": 13
+    }
+  ],
+  "errors": [
+    {
+      "index": 22,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_07.jpg",
+      "expected": "鸡腿",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 26,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_11.jpg",
+      "expected": "鸡腿",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 36,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_06.jpg",
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 37,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_07.jpg",
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 39,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_09.jpg",
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 53,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_08.jpg",
+      "expected": "薯条",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": false
+    },
+    {
+      "index": 70,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_10.jpg",
+      "expected": "土豆块",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 75,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_15.jpg",
+      "expected": "土豆块",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": false
+    },
+    {
+      "index": 98,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_08.jpg",
+      "expected": "培根",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": false
+    },
+    {
+      "index": 105,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_15.jpg",
+      "expected": "培根",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": false
+    },
+    {
+      "index": 106,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_01.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 109,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_04.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 111,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_06.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 116,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_11.jpg",
+      "expected": "肉",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 117,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_12.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 118,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_13.jpg",
+      "expected": "肉",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": false
+    },
+    {
+      "index": 131,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_11.jpg",
+      "expected": "虾",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": false
+    },
+    {
+      "index": 147,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_12.jpg",
+      "expected": "鱼",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 156,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_06.jpg",
+      "expected": "烤肠",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 157,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_07.jpg",
+      "expected": "烤肠",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": false
+    },
+    {
+      "index": 158,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_08.jpg",
+      "expected": "烤肠",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 173,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_08.jpg",
+      "expected": "糕点",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 190,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_10.jpg",
+      "expected": "蔬菜",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": false
+    },
+    {
+      "index": 205,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_10.jpg",
+      "expected": "排骨",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    }
+  ],
+  "results": [
+    {
+      "index": 1,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_01.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 2,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_02.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 3,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_03.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 4,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_04.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 5,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_05.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 6,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_06.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 7,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_07.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 8,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_08.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 9,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_09.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 10,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_10.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 11,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_11.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 12,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_12.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 13,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_13.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 14,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_14.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 15,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/01_烤鸡_CHICKEN/01_烤鸡_CHICKEN_15.jpg",
+      "expected": "烤鸡",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": true
+    },
+    {
+      "index": 16,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_01.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 17,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_02.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 18,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_03.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 19,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_04.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 20,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_05.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 21,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_06.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 22,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_07.jpg",
+      "expected": "鸡腿",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 23,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_08.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 24,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_09.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 25,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_10.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 26,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_11.jpg",
+      "expected": "鸡腿",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 27,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_12.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 28,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_13.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 29,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_14.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 30,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/02_鸡腿_DRUMSTICK/02_鸡腿_DRUMSTICK_15.jpg",
+      "expected": "鸡腿",
+      "predicted": "鸡腿",
+      "raw": "鸡腿",
+      "correct": true
+    },
+    {
+      "index": 31,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_01.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 32,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_02.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 33,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_03.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 34,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_04.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 35,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_05.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 36,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_06.jpg",
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 37,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_07.jpg",
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 38,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_08.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 39,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_09.jpg",
+      "expected": "鸡翅",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 40,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_10.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 41,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_11.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 42,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_12.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 43,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_13.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 44,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_14.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 45,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/03_鸡翅_WINGS/03_鸡翅_WINGS_15.jpg",
+      "expected": "鸡翅",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": true
+    },
+    {
+      "index": 46,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_01.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 47,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_02.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 48,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_03.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 49,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_04.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 50,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_05.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 51,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_06.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 52,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_07.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 53,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_08.jpg",
+      "expected": "薯条",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": false
+    },
+    {
+      "index": 54,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_09.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 55,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_10.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 56,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_11.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 57,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_12.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 58,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_13.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 59,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_14.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 60,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/04_薯条_FRIES/04_薯条_FRIES_15.jpg",
+      "expected": "薯条",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": true
+    },
+    {
+      "index": 61,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_01.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 62,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_02.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 63,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_03.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 64,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_04.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 65,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_05.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 66,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_06.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 67,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_07.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 68,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_08.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 69,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_09.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 70,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_10.jpg",
+      "expected": "土豆块",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 71,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_11.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 72,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_12.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 73,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_13.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 74,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_14.jpg",
+      "expected": "土豆块",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": true
+    },
+    {
+      "index": 75,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/05_土豆块_POTATO_BLOCKS/05_土豆块_POTATO_BLOCKS_15.jpg",
+      "expected": "土豆块",
+      "predicted": "薯条",
+      "raw": "薯条",
+      "correct": false
+    },
+    {
+      "index": 76,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_01.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 77,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_02.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 78,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_03.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 79,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_04.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 80,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_05.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 81,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_06.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 82,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_07.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 83,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_08.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 84,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_09.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 85,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_10.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 86,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_11.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 87,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_12.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 88,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_13.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 89,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_14.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 90,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/06_牛排_STEAK/06_牛排_STEAK_15.jpg",
+      "expected": "牛排",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": true
+    },
+    {
+      "index": 91,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_01.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 92,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_02.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 93,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_03.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 94,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_04.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 95,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_05.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 96,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_06.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 97,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_07.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 98,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_08.jpg",
+      "expected": "培根",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": false
+    },
+    {
+      "index": 99,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_09.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 100,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_10.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 101,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_11.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 102,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_12.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 103,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_13.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 104,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_14.jpg",
+      "expected": "培根",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": true
+    },
+    {
+      "index": 105,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/07_培根_BACON/07_培根_BACON_15.jpg",
+      "expected": "培根",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": false
+    },
+    {
+      "index": 106,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_01.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 107,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_02.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 108,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_03.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 109,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_04.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 110,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_05.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 111,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_06.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 112,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_07.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 113,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_08.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 114,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_09.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 115,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_10.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 116,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_11.jpg",
+      "expected": "肉",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 117,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_12.jpg",
+      "expected": "肉",
+      "predicted": "牛排",
+      "raw": "牛排",
+      "correct": false
+    },
+    {
+      "index": 118,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_13.jpg",
+      "expected": "肉",
+      "predicted": "培根",
+      "raw": "培根",
+      "correct": false
+    },
+    {
+      "index": 119,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_14.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 120,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/08_肉_MEAT/08_肉_MEAT_15.jpg",
+      "expected": "肉",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": true
+    },
+    {
+      "index": 121,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_01.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 122,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_02.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 123,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_03.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 124,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_04.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 125,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_05.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 126,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_06.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 127,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_07.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 128,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_08.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 129,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_09.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 130,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_10.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 131,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_11.jpg",
+      "expected": "虾",
+      "predicted": "鸡翅",
+      "raw": "鸡翅",
+      "correct": false
+    },
+    {
+      "index": 132,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_12.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 133,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_13.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 134,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_14.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾",
+      "correct": true
+    },
+    {
+      "index": 135,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/09_虾_SHRIMP/09_虾_SHRIMP_15.jpg",
+      "expected": "虾",
+      "predicted": "虾",
+      "raw": "虾、蔬菜、肉",
+      "correct": true
+    },
+    {
+      "index": 136,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_01.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 137,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_02.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 138,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_03.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 139,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_04.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 140,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_05.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 141,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_06.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 142,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_07.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 143,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_08.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 144,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_09.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 145,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_10.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 146,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_11.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 147,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_12.jpg",
+      "expected": "鱼",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 148,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_13.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 149,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_14.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 150,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/10_鱼_FISH/10_鱼_FISH_15.jpg",
+      "expected": "鱼",
+      "predicted": "鱼",
+      "raw": "鱼",
+      "correct": true
+    },
+    {
+      "index": 151,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_01.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 152,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_02.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 153,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_03.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 154,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_04.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 155,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_05.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 156,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_06.jpg",
+      "expected": "烤肠",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 157,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_07.jpg",
+      "expected": "烤肠",
+      "predicted": "肉",
+      "raw": "肉",
+      "correct": false
+    },
+    {
+      "index": 158,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_08.jpg",
+      "expected": "烤肠",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 159,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_09.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 160,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_10.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 161,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_11.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 162,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_12.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 163,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_13.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 164,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_14.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠",
+      "correct": true
+    },
+    {
+      "index": 165,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/11_烤肠_SAUSAGES/11_烤肠_SAUSAGES_15.jpg",
+      "expected": "烤肠",
+      "predicted": "烤肠",
+      "raw": "烤肠、蔬菜、肉",
+      "correct": true
+    },
+    {
+      "index": 166,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_01.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 167,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_02.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 168,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_03.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 169,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_04.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 170,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_05.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 171,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_06.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 172,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_07.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 173,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_08.jpg",
+      "expected": "糕点",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 174,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_09.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 175,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_10.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 176,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_11.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 177,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_12.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 178,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_13.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 179,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_14.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 180,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/12_糕点_PASTRY/12_糕点_PASTRY_15.jpg",
+      "expected": "糕点",
+      "predicted": "糕点",
+      "raw": "糕点",
+      "correct": true
+    },
+    {
+      "index": 181,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_01.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 182,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_02.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 183,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_03.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 184,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_04.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 185,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_05.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 186,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_06.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 187,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_07.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 188,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_08.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 189,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_09.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 190,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_10.jpg",
+      "expected": "蔬菜",
+      "predicted": "土豆块",
+      "raw": "土豆块",
+      "correct": false
+    },
+    {
+      "index": 191,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_11.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 192,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_12.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 193,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_13.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 194,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_14.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 195,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/13_蔬菜_VEGGIES/13_蔬菜_VEGGIES_15.jpg",
+      "expected": "蔬菜",
+      "predicted": "蔬菜",
+      "raw": "蔬菜",
+      "correct": true
+    },
+    {
+      "index": 196,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_01.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 197,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_02.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 198,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_03.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 199,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_04.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 200,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_05.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 201,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_06.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 202,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_07.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 203,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_08.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 204,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_09.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 205,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_10.jpg",
+      "expected": "排骨",
+      "predicted": "烤鸡",
+      "raw": "烤鸡",
+      "correct": false
+    },
+    {
+      "index": 206,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_11.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 207,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_12.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 208,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_13.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 209,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_14.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 210,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/14_排骨_RIBS/14_排骨_RIBS_15.jpg",
+      "expected": "排骨",
+      "predicted": "排骨",
+      "raw": "排骨",
+      "correct": true
+    },
+    {
+      "index": 211,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_01.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 212,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_02.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 213,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_03.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 214,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_04.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 215,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_05.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 216,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_06.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 217,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_07.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 218,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_08.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 219,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_09.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 220,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_10.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 221,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_11.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 222,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_12.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 223,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_13.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 224,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_14.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 225,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/15_披萨_PIZZA/15_披萨_PIZZA_15.jpg",
+      "expected": "披萨",
+      "predicted": "披萨",
+      "raw": "披萨",
+      "correct": true
+    },
+    {
+      "index": 226,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_01.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 227,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_02.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 228,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_03.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 229,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_04.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 230,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_05.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 231,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_06.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 232,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_07.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 233,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_08.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 234,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_09.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 235,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_10.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 236,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_11.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 237,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_12.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 238,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_13.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 239,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_14.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    },
+    {
+      "index": 240,
+      "image": "/mnt/c/Users/Administrator/Desktop/food16正式测试集_240张/16_洋葱圈_ONION_RINGS/16_洋葱圈_ONION_RINGS_15.jpg",
+      "expected": "洋葱圈",
+      "predicted": "洋葱圈",
+      "raw": "洋葱圈",
+      "correct": true
+    }
+  ]
+}

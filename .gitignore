@@ -1,0 +1,58 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+local.properties
+google-services.json
+release.config
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# Android and Gradle build output
+.gradle/
+.kotlin/
+**/build/
+**/build_64/
+**/.cxx/
+**/.externalNativeBuild/
+**/captures/
+**/release_outputs/
+
+# Node tooling used by helper scripts
+node_modules/
+
+# Generated APK/AAB/APKS packages
+apk/
+*.apk
+*.aab
+*.apks
+
+# Large model and training artifacts.
+# Put these in GitHub Releases, Git LFS, Hugging Face, ModelScope, or cloud storage instead.
+models/**/*.mnn
+models/**/*.weight
+models/**/*.onnx
+models/**/*.pt
+models/**/*.pth
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.mtok
+android_source/YukeMnnLlmChat/app/src/main/assets/builtin_models/
+android_source/YukeMnnLlmChat/app/src/main/assets/food16_seg/*.mnn
+scripts/food16_seg_experiments/runs/
+scripts/food16_seg_experiments/logs/
+
+# Test/generated artifacts
+android_source/YukeMnnLlmChat/tests/smoke/artifacts/
+*.log
+*.pid

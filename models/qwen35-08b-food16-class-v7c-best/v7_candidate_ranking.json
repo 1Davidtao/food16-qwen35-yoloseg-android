@@ -1,0 +1,92 @@
+{
+  "best": {
+    "name": "v7c_ckpt240_foodrepair_lr035",
+    "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7c-ckpt240-foodrepair-lr035/lora",
+    "food_correct": 216,
+    "food_total": 240,
+    "food_accuracy": 0.9,
+    "amount_correct": 833,
+    "amount_total": 960,
+    "amount_accuracy": 0.8677083333333333,
+    "score_60_food_40_amount": 0.8870833333333334
+  },
+  "baseline": {
+    "name": "baseline_v6_ckpt240",
+    "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v6-calib-from-v5-lr08/lora/checkpoint-240",
+    "food_correct": 215,
+    "food_total": 240,
+    "food_accuracy": 0.8958333333333334,
+    "amount_correct": 831,
+    "amount_total": 960,
+    "amount_accuracy": 0.865625,
+    "score_60_food_40_amount": 0.88375
+  },
+  "candidates": [
+    {
+      "name": "v7c_ckpt240_foodrepair_lr035",
+      "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7c-ckpt240-foodrepair-lr035/lora",
+      "food_correct": 216,
+      "food_total": 240,
+      "food_accuracy": 0.9,
+      "amount_correct": 833,
+      "amount_total": 960,
+      "amount_accuracy": 0.8677083333333333,
+      "score_60_food_40_amount": 0.8870833333333334
+    },
+    {
+      "name": "v7d_final_amountfix_lr025",
+      "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7d-final-amountfix-lr025/lora",
+      "food_correct": 216,
+      "food_total": 240,
+      "food_accuracy": 0.9,
+      "amount_correct": 830,
+      "amount_total": 960,
+      "amount_accuracy": 0.8645833333333334,
+      "score_60_food_40_amount": 0.8858333333333335
+    },
+    {
+      "name": "v7e_ckpt360_amountfix_lr025",
+      "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7e-ckpt360-amountfix-lr025/lora",
+      "food_correct": 216,
+      "food_total": 240,
+      "food_accuracy": 0.9,
+      "amount_correct": 826,
+      "amount_total": 960,
+      "amount_accuracy": 0.8604166666666667,
+      "score_60_food_40_amount": 0.8841666666666668
+    },
+    {
+      "name": "v7a_ckpt240_balanced_lr02",
+      "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7a-ckpt240-balanced-lr02/lora",
+      "food_correct": 215,
+      "food_total": 240,
+      "food_accuracy": 0.8958333333333334,
+      "amount_correct": 832,
+      "amount_total": 960,
+      "amount_accuracy": 0.8666666666666667,
+      "score_60_food_40_amount": 0.8841666666666667
+    },
+    {
+      "name": "baseline_v6_ckpt240",
+      "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v6-calib-from-v5-lr08/lora/checkpoint-240",
+      "food_correct": 215,
+      "food_total": 240,
+      "food_accuracy": 0.8958333333333334,
+      "amount_correct": 831,
+      "amount_total": 960,
+      "amount_accuracy": 0.865625,
+      "score_60_food_40_amount": 0.88375
+    },
+    {
+      "name": "v7b_ckpt240_amount_lr035",
+      "lora": "/mnt/d/llm/saves/qwen35-08b-yuke-food16-amount-v7b-ckpt240-amount-lr035/lora",
+      "food_correct": 215,
+      "food_total": 240,
+      "food_accuracy": 0.8958333333333334,
+      "amount_correct": 826,
+      "amount_total": 960,
+      "amount_accuracy": 0.8604166666666667,
+      "score_60_food_40_amount": 0.8816666666666667
+    }
+  ]
+}

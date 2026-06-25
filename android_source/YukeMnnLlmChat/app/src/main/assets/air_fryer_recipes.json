@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "defaultSmallMaxPercent": 25,
+  "defaultMediumMaxPercent": 55,
+  "recipes": [
+    {
+      "food": "烤鸡",
+      "smallMaxPercent": 20,
+      "mediumMaxPercent": 45,
+      "small": { "tempC": 180, "minutes": 28 },
+      "medium": { "tempC": 180, "minutes": 38 },
+      "large": { "tempC": 180, "minutes": 50 },
+      "tip": "建议中途翻面，确认中心熟透后食用"
+    },
+    {
+      "food": "鸡腿",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 55,
+      "small": { "tempC": 180, "minutes": 18 },
+      "medium": { "tempC": 180, "minutes": 23 },
+      "large": { "tempC": 180, "minutes": 28 },
+      "tip": "建议中途翻面"
+    },
+    {
+      "food": "鸡翅",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 55,
+      "small": { "tempC": 180, "minutes": 14 },
+      "medium": { "tempC": 180, "minutes": 17 },
+      "large": { "tempC": 180, "minutes": 21 },
+      "tip": "建议中途翻面"
+    },
+    {
+      "food": "薯条",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 200, "minutes": 12 },
+      "medium": { "tempC": 200, "minutes": 16 },
+      "large": { "tempC": 200, "minutes": 20 },
+      "tip": "建议中途摇篮或翻动"
+    },
+    {
+      "food": "土豆块",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 60,
+      "small": { "tempC": 200, "minutes": 16 },
+      "medium": { "tempC": 200, "minutes": 22 },
+      "large": { "tempC": 200, "minutes": 28 },
+      "tip": "建议中途翻动"
+    },
+    {
+      "food": "牛排",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 50,
+      "small": { "tempC": 200, "minutes": 8 },
+      "medium": { "tempC": 200, "minutes": 12 },
+      "large": { "tempC": 200, "minutes": 16 },
+      "tip": "厚度不同会影响熟度，建议按口感复烤"
+    },
+    {
+      "food": "培根",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 180, "minutes": 7 },
+      "medium": { "tempC": 180, "minutes": 10 },
+      "large": { "tempC": 180, "minutes": 13 },
+      "tip": "薄片食材容易上色，注意观察"
+    },
+    {
+      "food": "肉",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 55,
+      "small": { "tempC": 180, "minutes": 14 },
+      "medium": { "tempC": 180, "minutes": 20 },
+      "large": { "tempC": 180, "minutes": 26 },
+      "tip": "不同肉类厚度差异较大，建议确认熟透"
+    },
+    {
+      "food": "虾",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 180, "minutes": 7 },
+      "medium": { "tempC": 180, "minutes": 10 },
+      "large": { "tempC": 180, "minutes": 13 },
+      "tip": "虾类熟得较快，避免过度烘烤"
+    },
+    {
+      "food": "鱼",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 55,
+      "small": { "tempC": 180, "minutes": 10 },
+      "medium": { "tempC": 180, "minutes": 14 },
+      "large": { "tempC": 180, "minutes": 18 },
+      "tip": "厚鱼块可适当延长时间"
+    },
+    {
+      "food": "烤肠",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 180, "minutes": 8 },
+      "medium": { "tempC": 180, "minutes": 12 },
+      "large": { "tempC": 180, "minutes": 15 },
+      "tip": "建议中途翻动"
+    },
+    {
+      "food": "糕点",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 55,
+      "small": { "tempC": 160, "minutes": 8 },
+      "medium": { "tempC": 160, "minutes": 12 },
+      "large": { "tempC": 160, "minutes": 16 },
+      "tip": "糕点易上色，建议观察表面状态"
+    },
+    {
+      "food": "蔬菜",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 180, "minutes": 8 },
+      "medium": { "tempC": 180, "minutes": 12 },
+      "large": { "tempC": 180, "minutes": 16 },
+      "tip": "建议中途翻动"
+    },
+    {
+      "food": "排骨",
+      "smallMaxPercent": 25,
+      "mediumMaxPercent": 55,
+      "small": { "tempC": 180, "minutes": 18 },
+      "medium": { "tempC": 180, "minutes": 25 },
+      "large": { "tempC": 180, "minutes": 32 },
+      "tip": "建议中途翻面，确认熟透"
+    },
+    {
+      "food": "披萨",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 180, "minutes": 7 },
+      "medium": { "tempC": 180, "minutes": 10 },
+      "large": { "tempC": 180, "minutes": 13 },
+      "tip": "注意芝士和边缘上色情况"
+    },
+    {
+      "food": "洋葱圈",
+      "smallMaxPercent": 30,
+      "mediumMaxPercent": 65,
+      "small": { "tempC": 190, "minutes": 8 },
+      "medium": { "tempC": 190, "minutes": 11 },
+      "large": { "tempC": 190, "minutes": 14 },
+      "tip": "建议中途摇篮或翻动"
+    }
+  ]
+}

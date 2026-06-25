@@ -1,0 +1,48 @@
+### FOOD16 v6: image classifier plus text behavior guardrails
+model_name_or_path: /mnt/d/llm/models/Qwen/Qwen3-VL-2B-Instruct
+trust_remote_code: true
+image_max_pixels: 262144
+
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 12
+lora_alpha: 24
+lora_dropout: 0.10
+lora_target: all
+freeze_vision_tower: true
+freeze_multi_modal_projector: true
+freeze_language_model: false
+
+quantization_bit: 4
+quantization_method: bitsandbytes
+upcast_layernorm: true
+
+dataset: yuke_food16_train,yuke_food16_text_train
+eval_dataset: yuke_food16_val,yuke_food16_text_val
+template: qwen3_vl_nothink
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 1
+
+output_dir: /mnt/d/llm/saves/qwen3vl-yuke-food16-v6/lora
+overwrite_output_dir: true
+logging_steps: 10
+save_steps: 120
+save_only_model: false
+plot_loss: true
+report_to: none
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.2e-5
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_steps: 20
+fp16: true
+gradient_checkpointing: true
+dataloader_num_workers: 1
+
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 120
